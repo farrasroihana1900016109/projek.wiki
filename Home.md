@@ -12,3 +12,5 @@ Minggu kelima dan keenam
 Minggu ketuju :
 * Publikasi ke github
 
+tampilan bisa berubah sewaktu waktu:
+![WEB](https://user-images.githubusercontent.com/76689962/120096199-43923100-c154-11eb-92d3-27fa7a2bf771.png)
