@@ -1,2 +1,5 @@
 Untuk minggu ini progres perkembangan web yang saya buat belum terlihat signifikan dari segi code/kodingan karena masih terpaku pada penetapan tema dan bentuk seperti apa web yang ingin dibuat,serta masih mencari referensi web serta belajar kodingan seperti apa yang ingin digunakan.
+
 ![login](https://user-images.githubusercontent.com/76689962/121377397-8205c800-c96c-11eb-916a-480490993a02.png)
+
+![register](https://user-images.githubusercontent.com/76689962/121379386-2c321f80-c96e-11eb-840a-27584bdf08c8.png)
