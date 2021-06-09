@@ -1,0 +1,1 @@
+Untuk minggu ini progres perkembangan web yang saya buat belum terlihat signifikan dari segi code/kodingan karena masih terpaku pada penetapan tema dan bentuk seperti apa web yang ingin dibuat,serta masih mencari referensi web serta belajar kodingan seperti apa yang ingin digunakan.
