@@ -1,1 +1,3 @@
-progres minggu ini saya merubah bagian tampilan login, menambah bagian register,merubah table product,serta merubah bagian mrnambahkan pesanan seperti tampilan dibawah :
+progres minggu ini saya merubah bagian tampilan login, menambah bagian register,merubah table product,serta merubah bagian menambahkan pesanan seperti tampilan dibawah :
+
+![login](https://user-images.githubusercontent.com/76689962/121807878-3874f000-cc80-11eb-8bc6-150a23822647.png)
